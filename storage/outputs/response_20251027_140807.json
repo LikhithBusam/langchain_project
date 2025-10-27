@@ -1,0 +1,42 @@
+{
+  "timestamp": "2025-10-27T14:08:07.953290",
+  "query": "Explain scheduling algorithms",
+  "response": "Based on the retrieved documents:\n\nTop result: OS LAB RECORD.pdf, page 10 (27.6% relevance)\n\n\n--- Document 1 ---\nFile: OS LAB RECORD.pdf\nPage: 10\nRelevance: 27.6%\nPreview: Page 10 of OS LAB RECORD.pdf\n\n--- Document 2 ---\nFile: OS LAB RECORD.pdf\nPage: 10\nRelevance: 27.6%\nPreview: Page 10 of OS LAB RECORD.pdf\n\n--- Document 3 ---\nFile: OS LAB RECORD.pdf\nPage: 10\nRelevance: 27.6%\nPreview: Page 10 of OS LAB RECORD.pdf\n\n--- Document 4 ---\nFile: OS LAB RECORD.pdf\nPage: 10\nRelevance: 27.6%\nPreview: Page 10 of OS LAB RECORD.pdf\n\n--- Document 5 ---\nFile: OS LAB RECORD.pdf\nPage: 10\nRelevance: 27.6%\nPreview: Page 10 of OS LAB RECORD.pdf\n\n\nThe most relevant information is found in 5 documents with an average similarity of 27.6%.",
+  "confidence": 0.2757258415222168,
+  "confidence_label": "MEDIUM",
+  "decision": "HUMAN_REVIEW",
+  "needs_review": true,
+  "review": "Quality: 7/10, Confidence: MEDIUM (RAG-only mode)",
+  "sources": [
+    {
+      "file": "OS LAB RECORD.pdf",
+      "page": 10,
+      "relevance": "27.6%"
+    },
+    {
+      "file": "OS LAB RECORD.pdf",
+      "page": 10,
+      "relevance": "27.6%"
+    },
+    {
+      "file": "OS LAB RECORD.pdf",
+      "page": 10,
+      "relevance": "27.6%"
+    },
+    {
+      "file": "OS LAB RECORD.pdf",
+      "page": 10,
+      "relevance": "27.6%"
+    },
+    {
+      "file": "OS LAB RECORD.pdf",
+      "page": 10,
+      "relevance": "27.6%"
+    }
+  ],
+  "stats": {
+    "top_similarity": "27.6%",
+    "avg_similarity": "27.6%",
+    "total_results": 5
+  }
+}

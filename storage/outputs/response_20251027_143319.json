@@ -1,0 +1,37 @@
+{
+  "timestamp": "2025-10-27T14:33:19.647739",
+  "query": "Explain scheduling algorithms",
+  "response": "I found relevant information about your query \"Explain scheduling algorithms\":\n\n**Primary Source:**\n- File: OS LAB RECORD.pdf\n- Page: 10\n- Relevance: 27.6%\n\nRetrieved Documents:\n1. OS LAB RECORD.pdf (Page 10) - 27.6% relevance\n2. OS LAB RECORD.pdf (Page 10) - 27.6% relevance\n3. OS LAB RECORD.pdf (Page 10) - 27.6% relevance\n\n\nBased on the retrieved documents, this appears to be the most relevant content related to your question.",
+  "confidence": 0.2757258415222168,
+  "confidence_label": "LOW",
+  "decision": "HUMAN_REVIEW",
+  "needs_review": true,
+  "review": "Quality: 8/10, Confidence: LOW (27.6%)",
+  "sources": [
+    {
+      "file": "OS LAB RECORD.pdf",
+      "page": 10,
+      "relevance": "27.6%"
+    },
+    {
+      "file": "OS LAB RECORD.pdf",
+      "page": 10,
+      "relevance": "27.6%"
+    },
+    {
+      "file": "OS LAB RECORD.pdf",
+      "page": 10,
+      "relevance": "27.6%"
+    },
+    {
+      "file": "OS LAB RECORD.pdf",
+      "page": 10,
+      "relevance": "27.6%"
+    },
+    {
+      "file": "OS LAB RECORD.pdf",
+      "page": 10,
+      "relevance": "27.6%"
+    }
+  ]
+}

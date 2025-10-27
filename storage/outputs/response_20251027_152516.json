@@ -1,0 +1,37 @@
+{
+  "timestamp": "2025-10-27T15:25:16.515880",
+  "query": "What lab experiments are included?",
+  "response": "I found relevant information about your query \"What lab experiments are included?\":\n\n**Primary Source:**\n- File: langchain 1.pdf\n- Page: 1\n- Relevance: 25.0%\n\nRetrieved Documents:\n1. langchain 1.pdf (Page 1) - 25.0% relevance\n2. langchain 1.pdf (Page 1) - 25.0% relevance\n3. langchain.pdf (Page 1) - 24.8% relevance\n\n\nBased on the retrieved documents, this appears to be the most relevant content related to your question.",
+  "confidence": 0.25,
+  "confidence_label": "LOW",
+  "decision": "HUMAN_REVIEW",
+  "needs_review": true,
+  "review": "Quality: 8/10, Confidence: LOW (25.0%)",
+  "sources": [
+    {
+      "file": "langchain 1.pdf",
+      "page": 1,
+      "relevance": "25.0%"
+    },
+    {
+      "file": "langchain 1.pdf",
+      "page": 1,
+      "relevance": "25.0%"
+    },
+    {
+      "file": "langchain.pdf",
+      "page": 1,
+      "relevance": "24.8%"
+    },
+    {
+      "file": "langchain.pdf",
+      "page": 1,
+      "relevance": "24.8%"
+    },
+    {
+      "file": "langchain.pdf",
+      "page": 1,
+      "relevance": "24.8%"
+    }
+  ]
+}

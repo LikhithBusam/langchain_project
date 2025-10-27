@@ -9,7 +9,22 @@ Pillow==10.2.0   # Image processing
 openpyxl==3.1.2  # Excel processing
 python-docx==1.1.2  # Word document processing
 
-# Vector Embeddings (for your existing pipeline)
-# google-generativeai  # For Gemini embeddings
-# voyageai  # For Voyage AI embeddings
-# chromadb  # Vector database
+# AI & LLM
+crewai>=1.2.0
+langchain>=0.3.27
+langchain-community>=0.3.27
+langchain-core>=0.3.0
+langchain-huggingface>=0.3.1
+huggingface-hub>=0.34.3
+transformers>=4.46.3
+litellm>=1.0.0
+langgraph>=0.2.0
+google-generativeai>=0.8.3  # Gemini AI
+
+# Vector Embeddings & Database
+chromadb>=1.1.1
+# google-generativeai  # For Gemini embeddings (optional)
+# voyageai  # For Voyage AI embeddings (optional)
+
+# UI Framework
+gradio>=4.0.0

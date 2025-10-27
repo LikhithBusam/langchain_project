@@ -1,0 +1,37 @@
+{
+  "timestamp": "2025-10-27T15:17:47.539538",
+  "query": "What lab experiments are included?",
+  "response": "I found relevant information about your query \"What lab experiments are included?\":\n\n**Primary Source:**\n- File: 1-AIagentsvsagenticAI.pdf\n- Page: 1\n- Relevance: 24.9%\n\nRetrieved Documents:\n1. 1-AIagentsvsagenticAI.pdf (Page 1) - 24.9% relevance\n2. OS LAB RECORD.pdf (Page 10) - 24.6% relevance\n3. OS LAB RECORD.pdf (Page 10) - 24.6% relevance\n\n\nBased on the retrieved documents, this appears to be the most relevant content related to your question.",
+  "confidence": 0.25,
+  "confidence_label": "LOW",
+  "decision": "HUMAN_REVIEW",
+  "needs_review": true,
+  "review": "Quality: 8/10, Confidence: LOW (25.0%)",
+  "sources": [
+    {
+      "file": "1-AIagentsvsagenticAI.pdf",
+      "page": 1,
+      "relevance": "24.9%"
+    },
+    {
+      "file": "OS LAB RECORD.pdf",
+      "page": 10,
+      "relevance": "24.6%"
+    },
+    {
+      "file": "OS LAB RECORD.pdf",
+      "page": 10,
+      "relevance": "24.6%"
+    },
+    {
+      "file": "OS LAB RECORD.pdf",
+      "page": 10,
+      "relevance": "24.6%"
+    },
+    {
+      "file": "OS LAB RECORD.pdf",
+      "page": 10,
+      "relevance": "24.6%"
+    }
+  ]
+}

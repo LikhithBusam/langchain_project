@@ -1,0 +1,37 @@
+{
+  "timestamp": "2025-10-27T14:55:44.930705",
+  "query": "What are the main operating system concepts covered?",
+  "response": "I found relevant information about your query \"What are the main operating system concepts covered?\":\n\n**Primary Source:**\n- File: langchain 1.pdf\n- Page: 1\n- Relevance: 28.1%\n\nRetrieved Documents:\n1. langchain 1.pdf (Page 1) - 28.1% relevance\n2. langchain 1.pdf (Page 1) - 28.1% relevance\n3. langchain.pdf (Page 1) - 27.8% relevance\n\n\nBased on the retrieved documents, this appears to be the most relevant content related to your question.",
+  "confidence": 0.2791133522987366,
+  "confidence_label": "LOW",
+  "decision": "HUMAN_REVIEW",
+  "needs_review": true,
+  "review": "Quality: 8/10, Confidence: LOW (27.9%)",
+  "sources": [
+    {
+      "file": "langchain 1.pdf",
+      "page": 1,
+      "relevance": "28.1%"
+    },
+    {
+      "file": "langchain 1.pdf",
+      "page": 1,
+      "relevance": "28.1%"
+    },
+    {
+      "file": "langchain.pdf",
+      "page": 1,
+      "relevance": "27.8%"
+    },
+    {
+      "file": "langchain.pdf",
+      "page": 1,
+      "relevance": "27.8%"
+    },
+    {
+      "file": "langchain.pdf",
+      "page": 1,
+      "relevance": "27.8%"
+    }
+  ]
+}
