@@ -1,0 +1,121 @@
+[
+  {
+    "timestamp": "2025-10-27T16:11:25.011824",
+    "question": "what is main points in that document",
+    "answer_length": 2223,
+    "confidence": 0.27028322219848633,
+    "approved": false,
+    "issues": [
+      "Low confidence: 27.0%"
+    ]
+  },
+  {
+    "timestamp": "2025-10-27T16:25:42.688180",
+    "question": "summarise the document",
+    "answer_length": 1836,
+    "confidence": 0.24881184101104736,
+    "approved": false,
+    "requires_hitl": true,
+    "issues": [
+      "Low confidence (24.9% < 85%)"
+    ]
+  },
+  {
+    "timestamp": "2025-10-27T16:33:07.605692",
+    "question": "summarise the document",
+    "answer_length": 1836,
+    "confidence": 0.24881184101104736,
+    "approved": false,
+    "requires_hitl": true,
+    "issues": [
+      "Low confidence (24.9% < 85%)"
+    ]
+  },
+  {
+    "timestamp": "2025-10-27T16:38:21.756389",
+    "question": "i want briefly explain  about what is in the document",
+    "answer_length": 1206,
+    "confidence": 0.2561759352684021,
+    "approved": false,
+    "requires_hitl": true,
+    "issues": [
+      "Low keyword relevance",
+      "Low confidence (25.6% < 85%)"
+    ]
+  },
+  {
+    "timestamp": "2025-10-27T16:39:19.202300",
+    "question": "define ai agent",
+    "answer_length": 265,
+    "confidence": 0.23205918073654175,
+    "approved": false,
+    "requires_hitl": true,
+    "issues": [
+      "Answer too short",
+      "Low confidence (23.2% < 85%)",
+      "Fallback answer detected"
+    ]
+  },
+  {
+    "timestamp": "2025-10-27T16:39:42.688145",
+    "question": "summarise the document",
+    "answer_length": 265,
+    "confidence": 0.2454250454902649,
+    "approved": false,
+    "requires_hitl": true,
+    "issues": [
+      "Answer too short",
+      "Low confidence (24.5% < 85%)",
+      "Fallback answer detected"
+    ]
+  },
+  {
+    "timestamp": "2025-10-27T16:46:04.170832",
+    "question": "summarise the document",
+    "answer_length": 1836,
+    "confidence": 0.24881184101104736,
+    "approved": false,
+    "requires_hitl": true,
+    "issues": [
+      "Low confidence (24.9% < 85%)"
+    ]
+  },
+  {
+    "timestamp": "2025-10-27T17:13:13.044064",
+    "question": "summarise the document",
+    "answer_length": 1664,
+    "confidence": 0.95,
+    "approved": true,
+    "requires_hitl": false,
+    "issues": []
+  },
+  {
+    "timestamp": "2025-10-27T17:14:49.086246",
+    "question": "Briefly explain about the document",
+    "answer_length": 1829,
+    "confidence": 0.95,
+    "approved": false,
+    "requires_hitl": true,
+    "issues": [
+      "Low keyword relevance"
+    ]
+  },
+  {
+    "timestamp": "2025-10-27T17:18:17.479729",
+    "question": "what are features in it",
+    "answer_length": 1010,
+    "confidence": 0.98,
+    "approved": true,
+    "requires_hitl": false,
+    "issues": []
+  },
+  {
+    "timestamp": "2025-10-27T17:22:21.345727",
+    "question": "summarise the document",
+    "answer_length": 1010,
+    "confidence": 0.98,
+    "approved": true,
+    "requires_hitl": false,
+    "issues": []
+  }
+]

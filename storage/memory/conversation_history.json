@@ -1,0 +1,245 @@
+[
+  {
+    "timestamp": "2025-10-27T16:11:25.006687",
+    "question": "what is main points in that document",
+    "answer": "⚠️ **Requires Human Review**\n\nSmart Research Assistant AI-Powered Research System Using LangChain Presented To: Dubai Ana October 24, 2025 1 Problem • Manual research takes 5-10 hours per report • Information scattered across multiple sources • Previous research is forgotten and repeated • No systematic quality checking process Result: Wasted time and money on repetitive work 2 Solution An AI system that automates research using 7 LangChain features: • Automatic file uploads and MCP data fetching • Multi-agent AI processing • Long-term memory for recall • Human-in-the-loop quality control • Generates reports in minutes Result: 10 hours →10 minutes — 95% cost savings 3 System Workflow 4-Layer Architecture: Input →AI Processing →Human Control →Output 1\n\n4.3 Layer 3: Human Control What happens: Human-in-the-loop ensures quality Process: • Confidence ¿85% →Auto-approve • Confidence ¡85% →Human reviews • Feedback loop to Writer if changes requested 4.4 Layer 4: Output What happens: Save, monitor, and deliver final report Features: • Saves conversation and research to memory • Tracks costs and performance • Generates final PDF report 5 LangChain Features Feature What It Does Benefit RAG Search documents Accurate answers Memory Remember past research Never repeat work Multi-Agent Multiple agents collaborate Faster & smarter Human-in-Loop Ask for approval Ensures accuracy MCP Connect external systems Live data access Tools Web search, calculators AI uses tools Middleware Track costs & performance Monitor everything 4\n\n4 System Layers 4.1 Layer 1: Input What happens: Upload files, validate, convert to images, generate embeddings, store in vector DB Features: • Accepts: PDF, Word, Excel, URLs • Cleans and processes data • Creates image embeddings for search • Stores in Vector Database Figure 1: Input Layer: File Upload, Processing Embeddings 4.2 Layer 2: AI Processing What happens: AI agents process query using embeddings, memory, and live data Agents: 1. Coordinator - Routes tasks 2. Analyzer - Retrieves relevant documents 3. Memory - Recalls past research 4. MCP - Fetches live external data 5. Writer - Generates response/report 6. Reviewer - Checks quality 3\n\n**Issues:** Low confidence: 27.0%",
+    "confidence": 0.27028322219848633,
+    "sources": [
+      {
+        "file": "langchain.pdf",
+        "page": 1,
+        "similarity": 0.27028322219848633
+      },
+      {
+        "file": "langchain.pdf",
+        "page": 4,
+        "similarity": 0.2691667675971985
+      },
+      {
+        "file": "langchain.pdf",
+        "page": 3,
+        "similarity": 0.2684747576713562
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-10-27T16:25:42.678048",
+    "question": "summarise the document",
+    "answer": "⚠️ **REQUIRES HUMAN REVIEW**\n\n**Generated Answer:**\nBased on the document:\n\n4.3 Layer 3: Human Control What happens: Human-in-the-loop ensures quality Process: • Confidence ¿85% →Auto-approve • Confidence ¡85% →Human reviews • Feedback loop to Writer if changes requested 4.4 Layer 4: Output What happens: Save, monitor, and deliver final report Features: • Saves conversation and research to memory • Tracks costs and performance • Generates final PDF report 5 LangChain Features Feature What It Does Benefit RAG Search documents Accurate answers Memory Remember past research Never repeat work Multi-Agent Multiple agents collaborate Faster & smarter Human-in-Loop Ask for approval Ensures accuracy MCP Connect external systems Live data access Tools Web search, calculators AI uses tools Middleware Track costs & performance Monitor everything 4\n\n6 Conclusion This system: • Automates research using 7 LangChain features • Saves 95% time and 90% cost • Quality-checked with Human-in-the-Loop • Generates final reports in minutes 10 hours →10 minutes with AI 5\n\n4 System Layers 4.1 Layer 1: Input What happens: Upload files, validate, convert to images, generate embeddings, store in vector DB Features: • Accepts: PDF, Word, Excel, URLs • Cleans and processes data • Creates image embeddings for search • Stores in Vector Database Figure 1: Input Layer: File Upload, Processing Embeddings 4.2 Layer 2: AI Processing What happens: AI agents process query using embeddings, memory, and live data Agents: 1. Coordinator - Routes tasks 2. Analyzer - Retrieves relevant documents 3. Memory - Recalls past research 4. MCP - Fetches live external data 5. Writer - Generates response/report 6. Reviewer - Checks quality 3\n\n**Quality Issues Detected:**\n• Low confidence (24.9% < 85%)\n\n**Recommendation:** Please verify this answer before use.",
+    "confidence": 0.24881184101104736,
+    "sources": [
+      {
+        "file": "langchain.pdf",
+        "page": 4,
+        "similarity": 0.24881184101104736
+      },
+      {
+        "file": "langchain.pdf",
+        "page": 5,
+        "similarity": 0.24058663845062256
+      },
+      {
+        "file": "langchain.pdf",
+        "page": 3,
+        "similarity": 0.23687469959259033
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-10-27T16:33:07.601798",
+    "question": "summarise the document",
+    "answer": "⚠️ **REQUIRES HUMAN REVIEW**\n\n**Generated Answer:**\nBased on the document:\n\n4.3 Layer 3: Human Control What happens: Human-in-the-loop ensures quality Process: • Confidence ¿85% →Auto-approve • Confidence ¡85% →Human reviews • Feedback loop to Writer if changes requested 4.4 Layer 4: Output What happens: Save, monitor, and deliver final report Features: • Saves conversation and research to memory • Tracks costs and performance • Generates final PDF report 5 LangChain Features Feature What It Does Benefit RAG Search documents Accurate answers Memory Remember past research Never repeat work Multi-Agent Multiple agents collaborate Faster & smarter Human-in-Loop Ask for approval Ensures accuracy MCP Connect external systems Live data access Tools Web search, calculators AI uses tools Middleware Track costs & performance Monitor everything 4\n\n6 Conclusion This system: • Automates research using 7 LangChain features • Saves 95% time and 90% cost • Quality-checked with Human-in-the-Loop • Generates final reports in minutes 10 hours →10 minutes with AI 5\n\n4 System Layers 4.1 Layer 1: Input What happens: Upload files, validate, convert to images, generate embeddings, store in vector DB Features: • Accepts: PDF, Word, Excel, URLs • Cleans and processes data • Creates image embeddings for search • Stores in Vector Database Figure 1: Input Layer: File Upload, Processing Embeddings 4.2 Layer 2: AI Processing What happens: AI agents process query using embeddings, memory, and live data Agents: 1. Coordinator - Routes tasks 2. Analyzer - Retrieves relevant documents 3. Memory - Recalls past research 4. MCP - Fetches live external data 5. Writer - Generates response/report 6. Reviewer - Checks quality 3\n\n**Quality Issues Detected:**\n• Low confidence (24.9% < 85%)\n\n**Recommendation:** Please verify this answer before use.",
+    "confidence": 0.24881184101104736,
+    "sources": [
+      {
+        "file": "langchain 1.pdf",
+        "page": 4,
+        "similarity": 0.24881184101104736
+      },
+      {
+        "file": "langchain 1.pdf",
+        "page": 5,
+        "similarity": 0.24058663845062256
+      },
+      {
+        "file": "langchain 1.pdf",
+        "page": 3,
+        "similarity": 0.23687469959259033
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-10-27T16:38:21.752518",
+    "question": "i want briefly explain  about what is in the document",
+    "answer": "⚠️ **REQUIRES HUMAN REVIEW**\n\n**Generated Answer:**\nBased on the document:\n\n4.3 Layer 3: Human Control What happens: Human-in-the-loop ensures quality Process: • Confidence ¿85% →Auto-approve • Confidence ¡85% →Human reviews • Feedback loop to Writer if changes requested 4.4 Layer 4: Output What happens: Save, monitor, and deliver final report Features: • Saves conversation and research to memory • Tracks costs and performance • Generates final PDF report 5 LangChain Features Feature What It Does Benefit RAG Search documents Accurate answers Memory Remember past research Never repeat work Multi-Agent Multiple agents collaborate Faster & smarter Human-in-Loop Ask for approval Ensures accuracy MCP Connect external systems Live data access Tools Web search, calculators AI uses tools Middleware Track costs & performance Monitor everything 4\n\n6 Conclusion This system: • Automates research using 7 LangChain features • Saves 95% time and 90% cost • Quality-checked with Human-in-the-Loop • Generates final reports in minutes 10 hours →10 minutes with AI 5\n\n**Quality Issues Detected:**\n• Low keyword relevance\n• Low confidence (25.6% < 85%)\n\n**Recommendation:** Please verify this answer before use.",
+    "confidence": 0.2561759352684021,
+    "sources": [
+      {
+        "file": "langchain.pdf",
+        "page": 4,
+        "similarity": 0.2561759352684021
+      },
+      {
+        "file": "langchain.pdf",
+        "page": 5,
+        "similarity": 0.2541685700416565
+      },
+      {
+        "file": "langchain.pdf",
+        "page": 2,
+        "similarity": 0.25173044204711914
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-10-27T16:39:19.200713",
+    "question": "define ai agent",
+    "answer": "⚠️ **REQUIRES HUMAN REVIEW**\n\n**Generated Answer:**\nNo relevant information found in the documents.\n\n**Quality Issues Detected:**\n• Answer too short\n• Low confidence (23.2% < 85%)\n• Fallback answer detected\n\n**Recommendation:** Please verify this answer before use.",
+    "confidence": 0.23205918073654175,
+    "sources": [
+      {
+        "file": "1-AIagentsvsagenticAI.pdf",
+        "page": 2,
+        "similarity": 0.23205918073654175
+      },
+      {
+        "file": "1-AIagentsvsagenticAI.pdf",
+        "page": 1,
+        "similarity": 0.22113937139511108
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-10-27T16:39:42.685410",
+    "question": "summarise the document",
+    "answer": "⚠️ **REQUIRES HUMAN REVIEW**\n\n**Generated Answer:**\nNo relevant information found in the documents.\n\n**Quality Issues Detected:**\n• Answer too short\n• Low confidence (24.5% < 85%)\n• Fallback answer detected\n\n**Recommendation:** Please verify this answer before use.",
+    "confidence": 0.2454250454902649,
+    "sources": [
+      {
+        "file": "1-AIagentsvsagenticAI.pdf",
+        "page": 1,
+        "similarity": 0.2454250454902649
+      },
+      {
+        "file": "1-AIagentsvsagenticAI.pdf",
+        "page": 2,
+        "similarity": 0.23992079496383667
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-10-27T16:46:04.165134",
+    "question": "summarise the document",
+    "answer": "⚠️ **REQUIRES HUMAN REVIEW**\n\n**Generated Answer:**\nBased on the document:\n\n4.3 Layer 3: Human Control What happens: Human-in-the-loop ensures quality Process: • Confidence ¿85% →Auto-approve • Confidence ¡85% →Human reviews • Feedback loop to Writer if changes requested 4.4 Layer 4: Output What happens: Save, monitor, and deliver final report Features: • Saves conversation and research to memory • Tracks costs and performance • Generates final PDF report 5 LangChain Features Feature What It Does Benefit RAG Search documents Accurate answers Memory Remember past research Never repeat work Multi-Agent Multiple agents collaborate Faster & smarter Human-in-Loop Ask for approval Ensures accuracy MCP Connect external systems Live data access Tools Web search, calculators AI uses tools Middleware Track costs & performance Monitor everything 4\n\n6 Conclusion This system: • Automates research using 7 LangChain features • Saves 95% time and 90% cost • Quality-checked with Human-in-the-Loop • Generates final reports in minutes 10 hours →10 minutes with AI 5\n\n4 System Layers 4.1 Layer 1: Input What happens: Upload files, validate, convert to images, generate embeddings, store in vector DB Features: • Accepts: PDF, Word, Excel, URLs • Cleans and processes data • Creates image embeddings for search • Stores in Vector Database Figure 1: Input Layer: File Upload, Processing Embeddings 4.2 Layer 2: AI Processing What happens: AI agents process query using embeddings, memory, and live data Agents: 1. Coordinator - Routes tasks 2. Analyzer - Retrieves relevant documents 3. Memory - Recalls past research 4. MCP - Fetches live external data 5. Writer - Generates response/report 6. Reviewer - Checks quality 3\n\n**Quality Issues Detected:**\n• Low confidence (24.9% < 85%)\n\n**Recommendation:** Please verify this answer before use.",
+    "confidence": 0.24881184101104736,
+    "sources": [
+      {
+        "file": "langchain 1.pdf",
+        "page": 4,
+        "similarity": 0.24881184101104736
+      },
+      {
+        "file": "langchain 1.pdf",
+        "page": 5,
+        "similarity": 0.24058663845062256
+      },
+      {
+        "file": "langchain 1.pdf",
+        "page": 3,
+        "similarity": 0.23687469959259033
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-10-27T17:13:13.040239",
+    "question": "summarise the document",
+    "answer": "Based on the document:\n\n4.3 Layer 3: Human Control What happens: Human-in-the-loop ensures quality Process: • Confidence ¿85% →Auto-approve • Confidence ¡85% →Human reviews • Feedback loop to Writer if changes requested 4.4 Layer 4: Output What happens: Save, monitor, and deliver final report Features: • Saves conversation and research to memory • Tracks costs and performance • Generates final PDF report 5 LangChain Features Feature What It Does Benefit RAG Search documents Accurate answers Memory Remember past research Never repeat work Multi-Agent Multiple agents collaborate Faster & smarter Human-in-Loop Ask for approval Ensures accuracy MCP Connect external systems Live data access Tools Web search, calculators AI uses tools Middleware Track costs & performance Monitor everything 4\n\n6 Conclusion This system: • Automates research using 7 LangChain features • Saves 95% time and 90% cost • Quality-checked with Human-in-the-Loop • Generates final reports in minutes 10 hours →10 minutes with AI 5\n\n4 System Layers 4.1 Layer 1: Input What happens: Upload files, validate, convert to images, generate embeddings, store in vector DB Features: • Accepts: PDF, Word, Excel, URLs • Cleans and processes data • Creates image embeddings for search • Stores in Vector Database Figure 1: Input Layer: File Upload, Processing Embeddings 4.2 Layer 2: AI Processing What happens: AI agents process query using embeddings, memory, and live data Agents: 1. Coordinator - Routes tasks 2. Analyzer - Retrieves relevant documents 3. Memory - Recalls past research 4. MCP - Fetches live external data 5. Writer - Generates response/report 6. Reviewer - Checks quality 3",
+    "confidence": 0.95,
+    "sources": [
+      {
+        "file": "langchain.pdf",
+        "page": 4,
+        "similarity": 0.95
+      },
+      {
+        "file": "langchain.pdf",
+        "page": 5,
+        "similarity": 0.7957170818376824
+      },
+      {
+        "file": "langchain.pdf",
+        "page": 3,
+        "similarity": 0.7356222509515589
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-10-27T17:14:49.081667",
+    "question": "Briefly explain about the document",
+    "answer": "⚠️ **REQUIRES HUMAN REVIEW**\n\n**Generated Answer:**\nBased on the document:\n\n4.3 Layer 3: Human Control What happens: Human-in-the-loop ensures quality Process: • Confidence ¿85% →Auto-approve • Confidence ¡85% →Human reviews • Feedback loop to Writer if changes requested 4.4 Layer 4: Output What happens: Save, monitor, and deliver final report Features: • Saves conversation and research to memory • Tracks costs and performance • Generates final PDF report 5 LangChain Features Feature What It Does Benefit RAG Search documents Accurate answers Memory Remember past research Never repeat work Multi-Agent Multiple agents collaborate Faster & smarter Human-in-Loop Ask for approval Ensures accuracy MCP Connect external systems Live data access Tools Web search, calculators AI uses tools Middleware Track costs & performance Monitor everything 4\n\n4 System Layers 4.1 Layer 1: Input What happens: Upload files, validate, convert to images, generate embeddings, store in vector DB Features: • Accepts: PDF, Word, Excel, URLs • Cleans and processes data • Creates image embeddings for search • Stores in Vector Database Figure 1: Input Layer: File Upload, Processing Embeddings 4.2 Layer 2: AI Processing What happens: AI agents process query using embeddings, memory, and live data Agents: 1. Coordinator - Routes tasks 2. Analyzer - Retrieves relevant documents 3. Memory - Recalls past research 4. MCP - Fetches live external data 5. Writer - Generates response/report 6. Reviewer - Checks quality 3\n\n6 Conclusion This system: • Automates research using 7 LangChain features • Saves 95% time and 90% cost • Quality-checked with Human-in-the-Loop • Generates final reports in minutes 10 hours →10 minutes with AI 5\n\n**Quality Issues Detected:**\n• Low keyword relevance\n\n**Recommendation:** Please verify this answer before use.",
+    "confidence": 0.95,
+    "sources": [
+      {
+        "file": "langchain.pdf",
+        "page": 4,
+        "similarity": 0.95
+      },
+      {
+        "file": "langchain.pdf",
+        "page": 3,
+        "similarity": 0.770336136446264
+      },
+      {
+        "file": "langchain.pdf",
+        "page": 5,
+        "similarity": 0.6800841987681057
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-10-27T17:18:17.475400",
+    "question": "what are features in it",
+    "answer": "Based on the document:\n\n6 Conclusion This system: • Automates research using 7 LangChain features • Saves 95% time and 90% cost • Quality-checked with Human-in-the-Loop • Generates final reports in minutes 10 hours →10 minutes with AI 5\n\n4.3 Layer 3: Human Control What happens: Human-in-the-loop ensures quality Process: • Confidence ¿85% →Auto-approve • Confidence ¡85% →Human reviews • Feedback loop to Writer if changes requested 4.4 Layer 4: Output What happens: Save, monitor, and deliver final report Features: • Saves conversation and research to memory • Tracks costs and performance • Generates final PDF report 5 LangChain Features Feature What It Does Benefit RAG Search documents Accurate answers Memory Remember past research Never repeat work Multi-Agent Multiple agents collaborate Faster & smarter Human-in-Loop Ask for approval Ensures accuracy MCP Connect external systems Live data access Tools Web search, calculators AI uses tools Middleware Track costs & performance Monitor everything 4",
+    "confidence": 0.98,
+    "sources": [
+      {
+        "file": "langchain 1.pdf",
+        "page": 2,
+        "similarity": 0.98
+      },
+      {
+        "file": "langchain 1.pdf",
+        "page": 5,
+        "similarity": 0.7510320035225992
+      },
+      {
+        "file": "langchain 1.pdf",
+        "page": 4,
+        "similarity": 0.6464411870361798
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-10-27T17:22:21.342151",
+    "question": "summarise the document",
+    "answer": "Based on the document:\n\n6 Conclusion This system: • Automates research using 7 LangChain features • Saves 95% time and 90% cost • Quality-checked with Human-in-the-Loop • Generates final reports in minutes 10 hours →10 minutes with AI 5\n\n4.3 Layer 3: Human Control What happens: Human-in-the-loop ensures quality Process: • Confidence ¿85% →Auto-approve • Confidence ¡85% →Human reviews • Feedback loop to Writer if changes requested 4.4 Layer 4: Output What happens: Save, monitor, and deliver final report Features: • Saves conversation and research to memory • Tracks costs and performance • Generates final PDF report 5 LangChain Features Feature What It Does Benefit RAG Search documents Accurate answers Memory Remember past research Never repeat work Multi-Agent Multiple agents collaborate Faster & smarter Human-in-Loop Ask for approval Ensures accuracy MCP Connect external systems Live data access Tools Web search, calculators AI uses tools Middleware Track costs & performance Monitor everything 4",
+    "confidence": 0.98,
+    "sources": [
+      {
+        "file": "langchain.pdf",
+        "page": 2,
+        "similarity": 0.98
+      },
+      {
+        "file": "langchain.pdf",
+        "page": 5,
+        "similarity": 0.7219995345483021
+      },
+      {
+        "file": "langchain.pdf",
+        "page": 4,
+        "similarity": 0.6878361290399908
+      }
+    ]
+  }
+]
