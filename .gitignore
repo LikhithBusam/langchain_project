@@ -1,0 +1,34 @@
+# Google OAuth Credentials
+credentials.json
+token.pickle
+
+# Virtual Environment
+myenv/
+venv/
+env/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Temporary Files
+temp_screenshots/
+*.tmp
+*.temp
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

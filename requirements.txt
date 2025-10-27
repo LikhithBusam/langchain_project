@@ -1,0 +1,15 @@
+# Google Drive API
+google-auth-oauthlib==1.2.0
+google-auth-httplib2==0.2.0
+google-api-python-client==2.111.0
+
+# Document Processing
+PyMuPDF==1.24.0  # PDF processing
+Pillow==10.2.0   # Image processing
+openpyxl==3.1.2  # Excel processing
+python-docx==1.1.2  # Word document processing
+
+# Vector Embeddings (for your existing pipeline)
+# google-generativeai  # For Gemini embeddings
+# voyageai  # For Voyage AI embeddings
+# chromadb  # Vector database
